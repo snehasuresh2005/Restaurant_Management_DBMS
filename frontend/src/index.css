@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter", sans-serif;
+}
+button {
+  transition: all 0.2s ease-in-out;
+}
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}

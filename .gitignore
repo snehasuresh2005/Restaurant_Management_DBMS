@@ -1,0 +1,20 @@
+# Git ignore configuration
+# Dependency directories
+node_modules/
+
+# Environment / secret files (never commit real credentials)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Optional logs
+*.log
+logs/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
